@@ -1,0 +1,16 @@
+# Caesar Cipher Tool - Requirements
+# 
+# Core requirements (all applications need):
+# - Python 3.7+ (built-in)
+# - tkinter (usually included with Python)
+#
+# Optional requirements (for full feature set):
+
+# Visualization and graphing
+matplotlib>=3.5.0
+
+# Optional: for enhanced performance on large files
+# numpy>=1.21.0
+
+# Optional: for advanced features
+# pillow>=9.0.0
